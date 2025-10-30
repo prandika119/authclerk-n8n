@@ -48,7 +48,7 @@ export default function LoginForm({ webhookUrl }: { webhookUrl: string }) {
             setPopup({
                 show: true,
                 type: "error",
-                message: "Terjadi kesalahan koneksi ke server.",
+                message: "Email atau password tidak sesuai.",
             });
         }
     };
@@ -57,9 +57,9 @@ export default function LoginForm({ webhookUrl }: { webhookUrl: string }) {
         <div className="h-screen w-screen flex justify-center items-center bg-slate-100">
             <form
                 onSubmit={handleSubmit}
-                className="sm:shadow-xl px-8 pb-8 pt-12 sm:bg-white rounded-xl space-y-8 min-w-[350px] w-full max-w-md"
+                className="sm:shadow-xl px-8 pb-8 pt-12 sm:bg-white rounded-xl space-y-8 min-w-[350px] w-full max-w-md form-card"
             >
-                <h2 className="font-semibold text-2xl text-black text-center">Login Chatbot RoboAI</h2>
+                <h2 className="font-semibold text-2xl text-center brand-title">Login Chatbot RoboAI</h2>
                 <div className="mb-4">
                     <label className="block text-sm font-medium text-gray-700" htmlFor="email">
                         Email Robota
@@ -93,14 +93,14 @@ export default function LoginForm({ webhookUrl }: { webhookUrl: string }) {
                 </div>
                 <button
                     type="submit"
-                    className="w-full py-2 px-4 bg-indigo-600 text-white font-semibold rounded-md hover:bg-indigo-700 transition"
+                    className="w-full py-2 px-4 btn-primary font-semibold transition"
                     disabled={loading}
                 >
                     {loading ? "Memproses..." : "Login"}
                 </button>
                 <p className="text-center text-black text-sm">
                     Need to create an account?{' '}
-                    <Link className="text-indigo-500 hover:underline" href="https://robota.app/id/signup">
+                    <Link className="link-accent hover:underline" href="https://robota.app/id/signup">
                         Create Account
                     </Link>
                 </p>
@@ -125,7 +125,7 @@ export default function LoginForm({ webhookUrl }: { webhookUrl: string }) {
                         {popup.type === "success" ? (
                             <a
                                 href="https://t.me/RoboAI_AsistenHotelManager_bot"
-                                className="bg-blue-500 text-white font-bold py-2 px-4 rounded hover:bg-blue-700 transition-colors"
+                                className="btn-primary font-bold py-2 px-4 rounded transition-colors"
                                 target="_blank"
                                 rel="noopener noreferrer"
                             >

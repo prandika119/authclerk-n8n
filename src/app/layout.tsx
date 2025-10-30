@@ -23,16 +23,8 @@ export default function RootLayout({
         // <ClerkProvider>
         <html lang="en">
             <body>
-                <header
-                    style={{
-                        backgroundColor: "white",
-                        padding: "1rem",
-                        display: "flex",
-                        justifyContent: "space-between",
-                        alignItems: "center",
-                    }}
-                >
-                    <h1 style={{ color: "black" }}>Chatbot Robota</h1>
+                <header className="brand-header">
+                    <h1 className="brand-title">Chatbot Robota</h1>
                 </header>
                 <main>{children}</main>
             </body>
